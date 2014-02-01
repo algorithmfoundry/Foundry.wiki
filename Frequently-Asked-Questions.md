@@ -10,4 +10,4 @@ The Cognitive Foundry version 3.0.0 requires Java 1.6.
 ### Why are there so many generics?
 The generics are there to enable people to use custom data and components with various algorithms. In browsing the documentation you may come across some nasty generic definitions, but our goal is to take the burden of the generic definitions on our end so that the classes will work as people expect when they are using them.
 
-See the Java Generics Tutorial to learn more.
+See the [Java Generics Tutorial](http://docs.oracle.com/javase/tutorial/java/generics/) to learn more.
