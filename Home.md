@@ -1,3 +1,5 @@
 The [Cognitive Foundry](http://foundry.sandia.gov) is a modular Java software library for the research and development of cognitive systems. It contains many reusable components for machine learning, statistics, text analysis, and cognitive modeling. It is primarily designed to be easy to plug into applications to provide adaptive behaviors. It is released under the open source BSD License.
 
 For questions, use the [community forum](http://www.cognitivefoundry.org/?post_type=forum) or the [cognitive-foundry@googlegroups.com](https://groups.google.com/forum/#!forum/cognitive-foundry) mailing list. For more information and for Foundry news, visit the [cognitivefoundry.org](http://www.cognitivefoundry.org/) community site and follow [@AlgoFoundry](https://twitter.com/AlgoFoundry) on Twitter.
+
+The Foundry contains many [Machine Learning Algorithms](Machine Learning Algorithms) that can be used for research and incorporated into applications.
