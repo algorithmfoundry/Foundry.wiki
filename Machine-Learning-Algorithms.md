@@ -4,6 +4,7 @@ Here is a list of the machine learning algorithms available in the Foundry. Thes
 Supervised learning algorithms take input-output pairs to train a function that attempts generalize to produce outputs for new and unseen inputs. 
 
 ### Batch Supervised Learning
+Batch supervised learning is one of the most typical type of machine learning algorithm. They are given a collection of input-output pairs of examples and train a function to generalize from them.
 
   * [AdaBoost](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/AdaBoost.java)
   * [Bagging](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/BaggingCategorizerLearner.java) and [Balanced Bagging](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/CategoryBalancedBaggingLearner.java)
