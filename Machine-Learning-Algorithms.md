@@ -5,14 +5,13 @@ Supervised learning algorithms take input-output pairs to train a function that 
 
 ### Batch Supervised Learning
 
-  * [Naive Bayes](../blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/bayes/VectorNaiveBayesCategorizer.java)
   * [AdaBoost](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/AdaBoost.java)
   * [Bagging](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/BaggingCategorizerLearner.java) and [Balanced Bagging](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/CategoryBalancedBaggingLearner.java)
   * [Decision Tree](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/tree/CategorizationTreeLearner.java)
   * [IVoting](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/IVotingCategorizerLearner.java) and [Balanced IVoting](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/CategoryBalancedIVotingLearner.java)
-  * [Nearest Neighbor](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/nearest/NearestNeighbor.java)
-  * [K-Nearest Neighbor](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/nearest/KNearestNeighbor.java)
   * [Kernel Regression](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/regression/KernelBasedIterativeRegression.java)
+  * [Naive Bayes](../blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/bayes/VectorNaiveBayesCategorizer.java)
+  * [Nearest Neighbor](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/nearest/NearestNeighbor.java) and[K-Nearest Neighbor](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/nearest/KNearestNeighbor.java)
   * [Linear Regression](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/regression/LinearBasisRegression.java) and [Multivariate Linear Regression](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/regression/MultivariateLinearRegression.java)
   * [Locally-weighted Regression](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/regression/LocallyWeightedFunction.java)
   * [Logistic Regression](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/regression/LogisticRegression.java)
@@ -35,13 +34,13 @@ These are supervised algorithms that can learn incrementally from a stream of da
   * [Margin Infused Relaxed Algorithm (MIRA)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/perceptron/OnlineBinaryMarginInfusedRelaxedAlgorithm.java)
   * [Online Bagging](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/OnlineBaggingCategorizerLearner.java)
   * [Online Perceptron](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/perceptron/OnlinePerceptron.java)
+  * [Online Voted Perceptron](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/perceptron/OnlineVotedPerceptron.java)
   * [Passive-Aggressive Perceptron (PA-I and PA-II)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/perceptron/OnlinePassiveAggressivePerceptron.java)
   * [Projectron](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/perceptron/kernel/Projectron.java)
   * [Ramp Loss Passive-Aggressive Perceptron (PA^R)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/perceptron/OnlineRampPassiveAggressivePerceptron.java)
+  * [Relaxed Online Maximum Margin Algorithm (ROMMA)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/perceptron/RelaxedOnlineMaximumMarginAlgorithm.java)
   * [Shifting Perceptron](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/perceptron/OnlineShiftingPerceptron.java)
   * [Stoptron](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/perceptron/kernel/Stoptron.java)
-  * [Online Voted Perceptron](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/perceptron/OnlineVotedPerceptron.java)
-  * [Relaxed Online Maximum Margin Algorithm (ROMMA)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/perceptron/RelaxedOnlineMaximumMarginAlgorithm.java)
   * [Winnow](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/perceptron/Winnow.java)
 
 ## Unsupervised Learning
@@ -49,16 +48,15 @@ These are supervised algorithms that can learn incrementally from a stream of da
 The unsupervised learning algorithms are used with data that is not labeled. Clustering algorithms are usually dependent on using a provided [distance metric](https://github.com/algorithmfoundry/Foundry/tree/master/Components/LearningCore/Source/gov/sandia/cognition/learning/function/distance).
 
   * [Affinity Propagation](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/AffinityPropagation.java)
-  * [Hierarchical Agglomerative Clustering](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/AgglomerativeClusterer.java)
   * [Dirichlet Process Clustering](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/DirichletProcessClustering.java)
-  * [K-Means Clustering] (https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/KMeansClusterer.java) 
-  * [Partitional Custering](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/PartitionalClusterer.java)
-  * [Hidden Markov Model](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/hmm/BaumWelchAlgorithm.java)
-  * [Markov Chain](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/hmm/MarkovChain.java)
-  * [Thin Singular Value Decomposition](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/pca/ThinSingularValueDecomposition.java)
-  * [Principal Components Analysis (PCA)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/pca/PrincipalComponentsAnalysis.java)
-  * [Kernel Principal Components Analysis](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/pca/KernelPrincipalComponentsAnalysis.java)
   * [Generalized Hebbian Algorithm](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/pca/GeneralizedHebbianAlgorithm.java)
+  * [Hidden Markov Model](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/hmm/BaumWelchAlgorithm.java)
+  * [Hierarchical Agglomerative Clustering](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/AgglomerativeClusterer.java)
+  * [K-Means Clustering](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/KMeansFactory.java) and [Generalized Expectation Maximization Hard Assignment Clustering](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/KMeansClusterer.java) 
+  * [Partitional Custering](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/PartitionalClusterer.java)
+  * [Markov Chain](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/hmm/MarkovChain.java)
+  * [Principal Components Analysis (PCA)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/pca/PrincipalComponentsAnalysis.java) and [Kernel Principal Components Analysis](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/pca/KernelPrincipalComponentsAnalysis.java)
+  * [Thin Singular Value Decomposition](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/pca/ThinSingularValueDecomposition.java)
 
 ## Optimization Algorithms for Learning
 
@@ -66,23 +64,30 @@ General optimization methods can usually work with a variety of learned function
 
  * [Broyden-Fletcher-Goldfarb-Shanno (BFGS)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/minimization/FunctionMinimizerBFGS.java)
  * [Conjugate Gradient](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/minimization/FunctionMinimizerConjugateGradient.java)
- * [Fletcher Xu Hybrid Estimation](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/regression/FletcherXuHybridEstimation.java)
  * [Davidon-Flecher-Powell (DFP)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/minimization/FunctionMinimizerDFP.java)
  * [Direction Set (Powell's Method)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/minimization/FunctionMinimizerDirectionSetPowell.java)
+ * [Downhill Simplex (Nelder-Mead)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/minimization/FunctionMinimizerNelderMead.java)
  * [Fletcher-Revees conjugate gradient](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/minimization/FunctionMinimizerFletcherReeves.java)
+ * [Fletcher Xu Hybrid Estimation](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/regression/FletcherXuHybridEstimation.java)
  * [Gauss-Newton](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/regression/GaussNewtonAlgorithm.java)
+ * [Genetic Algorithms](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/genetic/GeneticAlgorithm.java)
  * [Gradient Descent](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/minimization/FunctionMinimizerGradientDescent.java)
  * [Least-squares](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/regression/LeastSquaresEstimator.java)
  * [Levenberg Marquardt](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/regression/LevenbergMarquardtEstimation.java)
  * [Liu-Storey conjugate gradient](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/minimization/FunctionMinimizerLiuStorey.java)
- * [Downhill Simplex (Nelder-Mead)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/minimization/FunctionMinimizerNelderMead.java)
  * [Polack-Ribiere conjugate gradient](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/minimization/FunctionMinimizerPolakRibiere.java)
  * [Root Finding](https://github.com/algorithmfoundry/Foundry/tree/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/root)
  * [Simulated Annealing](../blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/annealing/SimulatedAnnealer.java)
- * [Genetic Algorithms](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/genetic/GeneticAlgorithm.java)
+
+## Topic Detection Algorithms
+These are algorithms in the Text package that are typically used for topic detection.
+
+* [Latent Semantic Analysis (LSA)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/TextCore/Source/gov/sandia/cognition/text/topic/LatentSemanticAnalysis.java)
+* [Latent Dirichlet Allocation (LDA)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/TextCore/Source/gov/sandia/cognition/text/topic/LatentDirichletAllocationVectorGibbsSampler.java)
+* [Probabilistic Latent Semantic Analysis (pLSA)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/TextCore/Source/gov/sandia/cognition/text/topic/ProbabilisticLatentSemanticAnalysis.java)
 
 ## Baseline Learners
 These are just simple baseline learners that can be compared against.
 
- * [Mean](../blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/baseline/MeanLeaner.java)
+ * [Mean](../blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/baseline/MeanLearner.java)
  * [Most Frequent](../blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/baseline/MostFrequentLearner.java)
