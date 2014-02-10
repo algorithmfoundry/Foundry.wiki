@@ -87,7 +87,7 @@ These are algorithms in the Text package that are typically used for topic detec
 * [Probabilistic Latent Semantic Analysis (pLSA)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/TextCore/Source/gov/sandia/cognition/text/topic/ProbabilisticLatentSemanticAnalysis.java)
 
 ## Baseline Learners
-These are just simple baseline learners that can be compared against.
+These are just simple baseline learners that others can be [compared against](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/experiment/LearnerComparisonExperiment.java).
 
  * [Mean](../blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/baseline/MeanLearner.java)
  * [Most Frequent](../blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/baseline/MostFrequentLearner.java)
