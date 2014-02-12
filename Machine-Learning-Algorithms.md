@@ -84,16 +84,16 @@ General optimization methods can usually work with a variety of learned function
  * [Root Finding](https://github.com/algorithmfoundry/Foundry/tree/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/root)
  * [Simulated Annealing](../blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/annealing/SimulatedAnnealer.java)
 
-## Statistical Modeling for Learning
-These algorithms are in the statistics packages
+## Statistical Modeling Algorithms for Learning
+These algorithms are in the [statistics packages](https://github.com/algorithmfoundry/Foundry/tree/master/Components/LearningCore/Source/gov/sandia/cognition/statistics) and can be used with a variety of [distributions](https://github.com/algorithmfoundry/Foundry/tree/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/distribution)
 
-* [Kalman Filtering]
-* [Importance Sampling]
-* [Markov Chain Monte Carlo (MCMC)]
+* [Importance Sampling](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/bayesian/ImportanceSampling.java)
+* [Kalman Filtering](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/bayesian/KalmanFilter.java)
+* [Markov Chain Monte Carlo (MCMC)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/bayesian/MarkovChainMonteCarlo.java)
 * [Monte Carlo Integration](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/montecarlo/MonteCarloIntegrator.java)
-* [Metropolis Hastings]
-* [Particle Filtering]
-* [Rejection Sampling]
+* [Metropolis Hastings](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/bayesian/MetropolisHastingsAlgorithm.java)
+* [Particle Filtering](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/bayesian/ParticleFilter.java) and [Sampling Importance Resampling Particle Filter](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/bayesian/SamplingImportanceResamplingParticleFilter.java)
+* [Rejection Sampling](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/bayesian/RejectionSampling.java)
 
 ## Topic Detection Algorithms
 These are algorithms in the Text package that are typically used for topic detection.
