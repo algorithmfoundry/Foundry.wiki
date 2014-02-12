@@ -8,9 +8,11 @@ Batch supervised learning is one of the most typical type of machine learning al
 
   * [AdaBoost](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/AdaBoost.java)
   * [Bagging](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/BaggingCategorizerLearner.java) and [Balanced Bagging](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/CategoryBalancedBaggingLearner.java)
+  * [Bayesian Linear Regression](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/bayesian/BayesianLinearRegression.java) and [Bayesian Robust Linear Regression](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/bayesian/BayesianRobustLinearRegression.java)
   * [Decision Tree](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/tree/CategorizationTreeLearner.java)
   * [IVoting](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/IVotingCategorizerLearner.java) and [Balanced IVoting](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/CategoryBalancedIVotingLearner.java)
   * [Kernel Regression](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/regression/KernelBasedIterativeRegression.java)
+  * [Gaussian Process Regression](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/bayesian/GaussianProcessRegression.java)
   * [Naive Bayes](../blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/bayes/VectorNaiveBayesCategorizer.java)
   * [Nearest Neighbor](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/nearest/NearestNeighbor.java) and[K-Nearest Neighbor](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/nearest/KNearestNeighbor.java)
   * [Linear Regression](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/regression/LinearBasisRegression.java) and [Multivariate Linear Regression](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/regression/MultivariateLinearRegression.java)
@@ -79,6 +81,19 @@ General optimization methods can usually work with a variety of learned function
  * [Polack-Ribiere conjugate gradient](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/minimization/FunctionMinimizerPolakRibiere.java)
  * [Root Finding](https://github.com/algorithmfoundry/Foundry/tree/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/root)
  * [Simulated Annealing](../blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/annealing/SimulatedAnnealer.java)
+
+## Statistical Modeling for Learning
+These algorithms are in the statistics packages
+
+* [Dirichlet Process Mixture Model]
+* [Gaussian Mixture Model](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/distribution/MixtureOfGaussians.java)
+* [Kalman Filtering]
+* [Importance Sampling]
+* [Markov Chain Monte Carlo (MCMC)]
+* [Monte Carlo Integration](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/montecarlo/MonteCarloIntegrator.java)
+* [Metropolis Hastings]
+* [Particle Filtering]
+* [Rejection Sampling]
 
 ## Topic Detection Algorithms
 These are algorithms in the Text package that are typically used for topic detection.
