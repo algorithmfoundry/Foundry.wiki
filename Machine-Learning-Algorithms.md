@@ -4,7 +4,7 @@ Here is a list of the machine learning algorithms available in the Foundry. Thes
 Supervised learning algorithms take input-output pairs to train a function that attempts generalize to produce outputs for new and unseen inputs. 
 
 ### Batch Supervised Learning
-Batch supervised learning is one of the most typical type of machine learning algorithm. They are given a collection of input-output pairs of examples and train a function to generalize from them.
+Batch supervised learning is the most typical kind of machine learning algorithm. They are given a collection of labeled examples, represented as [input-output pairs](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/data/InputOutputPair.java)], and apply a learning algorithm to create a function that can generalize to new inputs. These algorithms can be used on their own or combined into [ensembles](https://github.com/algorithmfoundry/Foundry/tree/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble).
 
   * [AdaBoost](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/AdaBoost.java)
   * [Bagging](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/BaggingCategorizerLearner.java) and [Balanced Bagging](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/ensemble/CategoryBalancedBaggingLearner.java)
@@ -26,7 +26,7 @@ Batch supervised learning is one of the most typical type of machine learning al
 
 ### Incremental Supervised Learning
 
-These are supervised algorithms that can learn incrementally from a stream of data, commonly called online learning. Many have both linear and kernel forms.
+These are supervised algorithms that can learn incrementally from a stream of data, commonly called online learning. Many have both linear and [kernel](https://github.com/algorithmfoundry/Foundry/tree/master/Components/LearningCore/Source/gov/sandia/cognition/learning/function/kernel) forms.
 
   * [Adaptive Regularization of Weights (AROW)](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/confidence/AdaptiveRegularizationOfWeights.java)
   * [Adatron](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/perceptron/kernel/KernelAdatron.java)
@@ -48,7 +48,7 @@ These are supervised algorithms that can learn incrementally from a stream of da
 
 ## Unsupervised Learning
 
-The unsupervised learning algorithms are used with data that is not labeled. Clustering algorithms are usually dependent on using a provided [distance metric](https://github.com/algorithmfoundry/Foundry/tree/master/Components/LearningCore/Source/gov/sandia/cognition/learning/function/distance).
+The unsupervised learning algorithms can be used with data that is not labeled, to find and use patterns in the data. Clustering algorithms are usually dependent on using a provided [distance metric](https://github.com/algorithmfoundry/Foundry/tree/master/Components/LearningCore/Source/gov/sandia/cognition/learning/function/distance). Mixture models can also be created from different [statistical distributions](https://github.com/algorithmfoundry/Foundry/tree/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/distribution).
 
   * [Affinity Propagation](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/AffinityPropagation.java)
   * [Dirichlet Process Clustering](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/DirichletProcessClustering.java)
@@ -85,7 +85,7 @@ General optimization methods can usually work with a variety of learned function
  * [Simulated Annealing](../blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/annealing/SimulatedAnnealer.java)
 
 ## Statistical Modeling Algorithms for Learning
-These algorithms are in the [statistics packages](https://github.com/algorithmfoundry/Foundry/tree/master/Components/LearningCore/Source/gov/sandia/cognition/statistics) and can be used with a variety of [distributions](https://github.com/algorithmfoundry/Foundry/tree/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/distribution)
+These algorithms are in the [statistics packages](https://github.com/algorithmfoundry/Foundry/tree/master/Components/LearningCore/Source/gov/sandia/cognition/statistics) and can be used with a variety of [distributions](https://github.com/algorithmfoundry/Foundry/tree/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/distribution).
 
 * [Importance Sampling](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/bayesian/ImportanceSampling.java)
 * [Kalman Filtering](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/bayesian/KalmanFilter.java)
