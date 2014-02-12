@@ -52,9 +52,11 @@ The unsupervised learning algorithms are used with data that is not labeled. Clu
 
   * [Affinity Propagation](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/AffinityPropagation.java)
   * [Dirichlet Process Clustering](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/DirichletProcessClustering.java)
+  * [Dirichlet Process Mixture Model](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/bayesian/DirichletProcessMixtureModel.java)
   * [Generalized Hebbian Algorithm](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/pca/GeneralizedHebbianAlgorithm.java)
   * [Hidden Markov Model](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/hmm/BaumWelchAlgorithm.java)
   * [Hierarchical Agglomerative Clustering](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/AgglomerativeClusterer.java)
+  * [Gaussian Mixture Model](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/distribution/MixtureOfGaussians.java)
   * [K-Means Clustering](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/KMeansFactory.java) and [Generalized Expectation Maximization Hard Assignment Clustering](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/KMeansClusterer.java) 
   * [Partitional Custering](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/clustering/PartitionalClusterer.java)
   * [Markov Chain](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/learning/algorithm/hmm/MarkovChain.java)
@@ -85,8 +87,6 @@ General optimization methods can usually work with a variety of learned function
 ## Statistical Modeling for Learning
 These algorithms are in the statistics packages
 
-* [Dirichlet Process Mixture Model]
-* [Gaussian Mixture Model](https://github.com/algorithmfoundry/Foundry/blob/master/Components/LearningCore/Source/gov/sandia/cognition/statistics/distribution/MixtureOfGaussians.java)
 * [Kalman Filtering]
 * [Importance Sampling]
 * [Markov Chain Monte Carlo (MCMC)]
