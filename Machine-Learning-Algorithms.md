@@ -1,4 +1,6 @@
-Here is a list of the machine learning algorithms available in the Foundry. These algorithms are all implemented in Java and are designed to be used in applications and extended for research.
+This is a list of the machine learning algorithms currently available in the Foundry. These algorithms are all implemented in Java and are designed to be used and built upon in applications and research.
+
+Is there an algorithm that you don't see on the list that you think is worth including in the Foundry? Let us know by [adding an issue](https://github.com/algorithmfoundry/Foundry/issues?state=open) for it, or add a comment to an existing one.
 
 ## Supervised Learning
 Supervised learning algorithms take input-output pairs to train a function that attempts generalize to produce outputs for new and unseen inputs. 
